@@ -1,36 +1,19 @@
-# CARMA Deployment Project
+# carma dev deployment
 
-Welcome to the GitHub Pages deployment repository for one of the applications within the [Carma Monorepo](https://github.com/cismet/carma). This repository serves as the deployment endpoint for an application built under the cids architecture for reactive mapping applications (CARMA) framework, managed by cismet GmbH.
+This repository holds the build of one app from the `dev` branch of [cismet/carma](https://github.com/cismet/carma). Which app it is: look for this repository's name as `prj` of the `dev` target in `deployment-config.json` of cismet/carma, or find it on the dashboard.
 
-## About the Project
+- Address: `https://carma-dev-deployments.github.io/<repository>/`, also in the website field of this repository
+- All dev deployments with commit and live version: https://carma-dev-deployments.github.io/
 
-This repository contains the deployed code for a specific application from the extensive Carma Monorepo, which includes a wide array of applications. The code in the `main` branch here is solely for deployment purposes; it does not contain the source code itself.
+## How it works
 
-### Important Links
-- **Carma Monorepo:** [https://github.com/cismet/carma](https://github.com/cismet/carma)
-- **cismet GmbH:** [https://cismet.de](https://cismet.de)
+- `deployment.yml` in cismet/carma builds the apps that a push to `dev` touches and replaces the `gh-pages` branch of each with the new build. The commit message there names the carma commit: `deploy: cismet/carma@<sha>`.
+- A single app can also be deployed by hand: Actions, Deployment, Run workflow, with the carma project name and target `dev`.
+- When the repository does not exist yet, the first dev deploy creates it from [deployment_template](https://github.com/carma-dev-deployments/deployment_template) and turns on GitHub Pages.
+- The live version, where there is one, comes from the same workflow with target `live`: a repository in another organization or a container image. Some apps also have a `stable` build here, in a repository ending in `-stable`, deployed by hand.
 
-## Deployment Details
-
-The deployment to this repository's `gh-pages` branch is automated. Each push to the `dev` branch of the Carma Monorepo triggers a build process, followed by a deployment to this repository. It is important to note that while this deployment is fully functional, it is not the production environment URL.
-
-## Contributing
-
-Contributions are welcome and should be directed to the Carma Monorepo. If you are interested in contributing to the development and enhancement of the applications within the CARMA framework, please visit the main repository:
-
-👉 [Contribute Here](https://github.com/cismet/carma)
-
-Please follow the contribution guidelines outlined in the Monorepo to ensure a smooth collaboration process.
-
-## Contact
-
-For more information or any inquiries, you can reach out to cismet GmbH through our [website](https://cismet.de).
+Nothing here is edited by hand; the source code is in cismet/carma. This file comes from deployment_template, the template every dev deployment repository is created from.
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE file in the main Carma Monorepo for details.
-
-## Acknowledgments
-
-This deployment repository is maintained and managed by cismet GmbH, the creators of the cids architecture for reactive mapping applications (CARMA). Special thanks to all the contributors who make this project possible.
-
+MIT, see `LICENSE`.
