@@ -1,0 +1,1 @@
+{"version":3,"file":"deflate-B9JhHpvg.js","sources":["../../../../node_modules/@geomatico/maplibre-cog-protocol/node_modules/geotiff/dist-module/compression/deflate.js"],"names":["DeflateDecoder","BaseDecoder","buffer","inflate"],"mappings":"yFAGe,MAAMA,UAAuBC,CAAY,CACtD,YAAYC,EAAQ,CAClB,OAAOC,EAAQ,IAAI,WAAWD,CAAM,CAAC,EAAE,MACzC,CACF","x_google_ignoreList":[0]}
