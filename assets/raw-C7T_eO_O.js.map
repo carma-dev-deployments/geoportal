@@ -1,0 +1,1 @@
+{"version":3,"file":"raw-C7T_eO_O.js","names":["__esmMin","init_basedecoder","RawDecoder","init_raw","BaseDecoder","buffer"],"sources":["../../../../node_modules/@geomatico/maplibre-cog-protocol/node_modules/geotiff/dist-module/compression/raw.js"],"ignoreList":[0],"mappings":"A,2IAEqBE,EAArB,cAAwCE,CAAY,CAClD,YAAYC,EAAQ,CAClB,OAAOA,CACT,CACF,C"}

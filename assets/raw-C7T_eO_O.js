@@ -1,0 +1,1 @@
+import{n as a}from"./rolldown-runtime-BsfBoppg.js";import{n as o,t}from"./basedecoder-BPIrz2pd.js";var n;function e(){return(e=a((()=>{o(),n=class extends t{decodeBlock(r){return r}}})))()}e();export{n as default};

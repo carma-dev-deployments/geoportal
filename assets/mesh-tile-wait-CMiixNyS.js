@@ -1,0 +1,1 @@
+import{n as a}from"./rolldown-runtime-BsfBoppg.js";var E,e;function r(){return(r=a((()=>{E={RECEIVER:"receiver",SHADOW:"shadow"},e={MATERIAL:"material",REPLACEMENT_FAMILY:"replacement-family",SHADOW_FAMILY:"shadow-family",RENDER:"render",SHADOW_RENDER:"shadow-render",SHADOW_ACCUMULATION:"shadow-accumulation"}})))()}export{E as n,r,e as t};

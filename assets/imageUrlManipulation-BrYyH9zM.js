@@ -1,0 +1,1 @@
+import{n as a}from"./rolldown-runtime-BsfBoppg.js";var e,p;function r(){return(r=a((()=>{e="https://wupp-digitaltwin-assets.cismet.de/v2/geoportal/",p=t=>t&&t.replace("https://geo.wuppertal.de/geoportal/",e).replace("https://www.wuppertal.de/geoportal/",e)})))()}export{p as n,r as t};

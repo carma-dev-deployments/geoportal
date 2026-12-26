@@ -1,0 +1,1 @@
+import{n as o}from"./rolldown-runtime-BsfBoppg.js";var i;function e(){return(e=o((()=>{i=t=>{if(typeof t=="string")return t;if(typeof t!="object"||t===null)return;const{kind:n,addon:r}=t;return typeof n=="string"?n:typeof r=="string"?r:void 0}})))()}export{e as n,i as t};
