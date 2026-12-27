@@ -1,0 +1,1 @@
+import{n as u}from"./rolldown-runtime-BsfBoppg.js";var a,o,w;function f(){return(f=u((()=>{a=100,o=n=>new Promise(e=>{setTimeout(e,n)}),w=async(n,{patienceMs:e,steadyMs:r=0})=>{const s=Date.now()+e;let t;for(;;){const i=Date.now();if(t=n()?t??i:void 0,t!==void 0&&i-t>=r)return!0;if(i>=s)return!1;await o(a)}}})))()}export{o as n,w as r,f as t};
